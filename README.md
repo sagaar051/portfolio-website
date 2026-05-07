@@ -1,36 +1,173 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# 🚀 Sagar Gouda Portfolio
 
-First, run the development server:
+### B.Tech CSE Student | Java Developer | UI/UX Enthusiast | Full Stack Learner
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+🌐 **Live Portfolio:**  
+https://sagar-gouda-portfoliosagar-gouda-po.vercel.app/
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-success?style=for-the-badge)](https://sagar-gouda-portfoliosagar-gouda-po.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge)](https://www.linkedin.com/in/sagar051/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge)](https://github.com/sagaar051)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+</div>
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+# 📌 About This Project
 
-To learn more about Next.js, take a look at the following resources:
+This is my personal portfolio website developed to showcase my:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Technical skills
+- Development projects
+- UI/UX work
+- Certifications
+- Experience
+- Resume & contact information
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The portfolio represents my journey as a Computer Science Engineering student and aspiring software developer.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+# 🧑‍💻 About Me
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Hello! I'm **Sagar Gouda**, a passionate B.Tech Computer Science Engineering student focused on building impactful and user-friendly applications.
+
+I enjoy:
+- Java Development
+- Frontend Development
+- UI/UX Designing
+- Problem Solving
+- API Integration
+- Learning Modern Technologies
+
+Currently improving my skills in:
+- Data Structures & Algorithms
+- Full Stack Development
+- Backend Development
+- Software Engineering
+
+---
+
+# ⚡ Tech Stack
+
+## 💻 Languages
+- Java
+- JavaScript
+- TypeScript
+- SQL
+- HTML5
+- CSS3
+
+## 🚀 Frameworks & Tools
+- React.js
+- Next.js
+- Git & GitHub
+- Vercel
+- Figma
+- VS Code
+
+---
+
+# 📂 Featured Projects
+
+## 🏦 Banking Management System
+A Java-based banking application with account handling, transaction management, and secure operations.
+
+### Features
+- Account creation
+- Deposit & withdrawal
+- Transaction management
+- User-friendly interface
+
+---
+
+## 🛒 E-Commerce Website
+Responsive shopping website developed using HTML, CSS, JavaScript, and JSON.
+
+### Features
+- Product listing
+- Responsive UI
+- Dynamic product display
+- Interactive design
+
+---
+
+## 🚌 School Bus Tracking UI/UX
+A mobile app UI/UX design created in Figma for parents to track school buses efficiently.
+
+### Features
+- Live tracking concept
+- Parent-friendly interface
+- Clean mobile UI
+- Modern design approach
+
+---
+
+## 🏫 School Management System
+Java Maven-based application for managing school records and operations.
+
+### Features
+- Student management
+- School data handling
+- Structured Java architecture
+- Maven project setup
+
+---
+
+# 🌟 Portfolio Features
+
+✅ Responsive Design  
+✅ Modern UI/UX  
+✅ Smooth Animations  
+✅ Project Showcase  
+✅ Contact Section  
+✅ Resume Access  
+✅ Mobile Friendly  
+
+---
+
+# 📸 Website Preview
+
+## Home Page
+(Add screenshot here)
+
+---
+
+# 📈 Goals
+
+My current goals are:
+
+- Become a skilled Java Developer
+- Contribute to open-source projects
+- Secure software development internships
+- Build scalable full-stack applications
+- Continuously improve problem-solving skills
+
+---
+
+# 📬 Connect With Me
+
+## 🌐 Portfolio
+https://sagar-gouda-portfoliosagar-gouda-po.vercel.app/
+
+## 💼 LinkedIn
+https://www.linkedin.com/in/sagar051/
+
+## 💻 GitHub
+https://github.com/sagaar051
+
+---
+
+# ⭐ Support
+
+If you like this project, feel free to give it a ⭐ on GitHub.
+
+---
+
+<div align="center">
+
+### Thank You for Visiting 🚀
+
+</div>
